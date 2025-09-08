@@ -1,0 +1,499 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Tajawal", sans-serif;
+  list-style: none;
+  text-decoration: none;
+  scroll-behavior: smooth;
+  scroll-padding-top: 3rem;
+}
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 6%;
+  background-color: #e9ecef;
+  transition: all 0.6s ease;
+  -webkit-transition: all 0.6s ease;
+  -moz-transition: all 0.6s ease;
+  -ms-transition: all 0.6s ease;
+  -o-transition: all 0.6s ease;
+}
+.logo img {
+  max-width: 180px;
+  width: 100%;
+  height: 100%;
+  -object-fit: contain;
+}
+.navlist {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navlist li a {
+  display: inline-block;
+  padding: 3px 0;
+  margin: 0 18px;
+  color: #000;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+.navlist li a:hover {
+  border-bottom: 2px solid #0001fb;
+  /* color: #292fdd; */
+}
+/* Hamburger icon */
+.menu-toggle {
+  display: none;
+  font-size: 40px;
+  cursor: pointer;
+}
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  bottom: 1px;
+  /* border: 2px solid red; */
+}
+.hero-content {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  /* background-color: rgb(0 0 0 / 47%); */
+  text-align: center;
+}
+.hero-content h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #0001fceb;
+}
+.hero-content p {
+  font-size: 20px;
+  color: #0001fceb;
+}
+/* Services Section cards*/
+#set-card:hover {
+  box-shadow: 0px 7px 14px 6px rgb(13 110 253 / 31%);
+}
+.my-text {
+  display: inline-block;
+  border-bottom: 2px solid #000;
+  padding-bottom: 5px;
+}
+.card-body img {
+  margin-bottom: 10px;
+}
+/* ------------------ */
+.section-title {
+  display: inline-block;
+  border-bottom: 3px solid #0001fc;
+  color: #000000;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  font-size: 36px;
+  font-weight: 800;
+}
+.carousel-inner {
+  width: 100%;
+}
+.hero-section .row {
+  margin-right: 0;
+  margin-left: 0;
+}
+.about-company h2 {
+  text-align: center;
+  padding-block-end: 30px;
+  font-weight: bold;
+  color: #0a1a4a;
+}
+.about-company p {
+  color: #0a1a4a;
+  font-size: 25px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.5;
+  padding: 0 20px;
+}
+.about-company .btn {
+  color: #fff;
+  background-color: #0a1a4a;
+  width: 30%;
+  border-radius: 9px;
+  margin-left: 38%;
+  padding: 10px;
+  font-size: 25px;
+  font-weight: 600;
+}
+.about-company .btn:hover {
+  box-shadow: 0px 2px 13px 8px #0950b8;
+}
+/* sectoin about >>container */
+.contaner-about {
+  padding-block: 29px;
+  background-color: #dee2e6;
+  border-radius: 12px;
+  box-shadow: inset 0px 0px 8px 3px #6c757d59;
+  border: 1px solid rgba(209, 213, 219, 0.3);
+  margin-top: 15%;
+}
+/* ________________________________________ */
+/* about-company-pg2 another page name --> about.html */
+.about-company-grid {
+  margin-top: 40px;
+  padding-top: 40px;
+}
+.about-company-grid .container {
+  display: grid;
+  grid-template-rows: auto auto auto;
+  row-gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.company-text {
+  text-align: center;
+  color: #0a1a4a;
+}
+.company-text h1 {
+  color: #0606ad;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.company-text p {
+  font-size: 20px;
+  line-height: 2;
+  color: #090988;
+  font-weight: 500;
+}
+.company-image img {
+  width: 100%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+.card-pg2 {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 1px 20px 0px #0654c7;
+  text-align: center;
+}
+.card-pg2 h3 {
+  color: #0606ad;
+  margin-bottom: 15px;
+  font-size: 25px;
+  font-weight: 600;
+}
+.card-pg2 p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #090988;
+}
+/* way us */
+.why-us-section {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+  text-align: center;
+}
+.why-us-section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #0c76c7;
+}
+.why-us-section p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  color: #333;
+}
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.feature {
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;
+  background-color: #f8f9fa;
+  box-shadow: inset 0px 0px 8px 3px #dee2e6;
+}
+.feature:hover {
+  box-shadow: 0 4px 8px rgb(0 1 252);
+}
+.feature i {
+  font-size: 40px;
+  color: #0c76c7;
+  margin-bottom: 15px;
+}
+.feature h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.feature p {
+  font-size: 16px;
+  color: #555;
+}
+/* clint */
+.clients-text {
+  font-size: 1.25rem; /* تكبير الخط، ممكن تزوديه حسب ما تحبي */
+  font-weight: 500; /* اختياري: سمك الخط */
+}
+.clients-row {
+  overflow: hidden;
+}
+.clients-row .d-flex {
+  display: flex;
+  gap: 20px;
+}
+.clint-img img {
+  width: 100%;
+}
+/* Animation */
+@keyframes moveRight {
+  0% {
+    transform: translateX(-100%);
+  }
+  80% {
+    transform: translateX(60%);
+    -webkit-transform: translateX(60%);
+    -moz-transform: translateX(60%);
+    -ms-transform: translateX(60%);
+    -o-transform: translateX(60%);
+  }
+}
+@keyframes moveLeft {
+  0% {
+    transform: translateX(100%);
+  }
+  80% {
+    transform: translateX(-100%);
+    -webkit-transform: translateX(-100%);
+    -moz-transform: translateX(-100%);
+    -ms-transform: translateX(-100%);
+    -o-transform: translateX(-100%);
+  }
+}
+.marquee-right .d-flex {
+  animation: moveRight 12s linear alternate infinite;
+  -webkit-animation: moveRight 12s linear alternate infinite;
+}
+.marquee-left .d-flex {
+  animation: moveLeft 12s linear alternate infinite;
+  -webkit-animation: moveLeft 12s linear alternate infinite;
+}
+.d-flex .clint-img {
+  width: 200px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  /* padding-block: 29px; */
+  border: 1px solid rgba(13, 110, 253, 0.25);
+  box-shadow: 1px -1px 14px 0px rgb(191 191 234 / 95%);
+  border-radius: 50%;
+}
+.d-flex {
+  padding-block: 15px;
+}
+/* footer */
+.container .social-icons i {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 40px;
+  padding-inline: 4px;
+  padding-block: 3px;
+  transition: all 0.5s ease;
+}
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding-top: 16px;
+}
+.social-icons .back-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #0001fc;
+  border-radius: 50%;
+}
+.container .social-icons i:hover {
+  color: #ffffff;
+  transform: rotate3d(0, 0, 1, 360deg);
+}
+.text-white {
+  text-decoration-line: none;
+  -moz-text-decoration-line: none;
+}
+contact .row {
+  gap: 10%;
+}
+#contact {
+  background-color: #0a1a4ad6;
+}
+.container .contact-info i {
+  font-size: 27px;
+  color: #0001fc;
+}
+.container .contact-info a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgb(0 1 252);
+  color: white;
+}
+.container .footer-links li {
+  transition: all 0.5s ease;
+  padding-bottom: 17px;
+}
+/* logofooter */
+.container .logofooter img {
+  max-width: 320px;
+}
+.contact-info ul {
+  padding: 0;
+  margin: 0;
+  text-align: center;
+  padding-left: 16px;
+}
+.contact-info li {
+  display: flex;
+  display: flex;
+  align-items: center;
+  text-align: justify;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+.contact-info li i {
+  margin-right: 10px; /* مسافة بين الأيقونة والنص */
+  font-size: 1.2rem; /* حجم الأيقونة */
+}
+#contact .container .footer-row {
+  align-items: center;
+  justify-content: space-between;
+}
+/* scrool */
+.scroll {
+  position: fixed;
+  bottom: 1.1rem;
+  border-top: 2rem;
+  right: 1rem;
+}
+.scroll i {
+  font-size: 22px;
+  color: #fff;
+  background-color: #0001fc;
+  padding: 10px;
+  border-radius: 2rem;
+  border: #0001fc 2px solid;
+}
+/* __________________________the media________________________________ */
+/* for header& section hero */
+/* Tablet screens */
+@media (max-width: 905px) {
+  .navlist li a {
+    margin: 7px 6px;
+  }
+}
+/* Mobile screens */
+@media (max-width: 768px) {
+  .navlist {
+    position: absolute;
+    top: -344px; /* مخفية افتراضياً */
+    right: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(0 1 252 / 58%);
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 1px 1px 7px 0px #0001fbc9;
+    transition: top 0.4s ease-in-out;
+    z-index: 999;
+  }
+  .navlist.active {
+    top: 75px; /* تظهر عند الضغط على الهامبرجر */
+  }
+
+  .menu-toggle {
+    display: block;
+    color: #000;
+    font-size: 32px;
+    cursor: pointer;
+  }
+  .navlist li a {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+  }
+}
+@media (max-width: 900px) {
+  .hero-content {
+    display: none;
+  }
+}
+/* ___________ */
+/* scren taplet& mopile contaner carsoland company for chang direction colum*/
+@media (max-width: 1200px) {
+  .contaner-carc-comp {
+    flex-direction: column;
+    gap: 34px;
+  }
+}
+@media (max-width: 770px) {
+  .about-company .btn:hover {
+    box-shadow: 0px 2px 13px 8px #0950b8;
+  }
+}
+@media (max-width: 650px) {
+  #about {
+    margin-top: -21%;
+  }
+}
+/* ion about from screen 650  */
+/* __________________ */
+/* Responsive for smaller screens  from section company*/
+@media (max-width: 768px) {
+  .company-text p {
+    padding: 0 15px;
+  }
+}
+/* ___________________________ */
+/* logofooter */
+@media (max-width: 1200px) and (min-width: 768px) {
+  .container .logofooter img {
+    max-width: 200px;
+  }
+}
+@media (max-width: 769px) {
+  .container .logofooter img {
+    /* max-width: 150px; */
+    padding-bottom: 25px;
+  }
+  .social-icons {
+    padding-bottom: 20px;
+  }
+}
